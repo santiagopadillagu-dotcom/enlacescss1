@@ -1,0 +1,88 @@
+/* 1. Estilo base para todos los enlaces */
+a {
+  display: inline-block;        /* Hace que el enlace se comporte como "bloque pequeño" */
+  padding: 10px 15px;           /* Espaciado interno */
+  color: white;                 /* Texto blanco */
+  background-color: #4CAF50;    /* Verde de base */
+  text-decoration: none;        /* Quitar subrayado de los enlaces */
+  border-radius: 6px;           /* Bordes redondeados */
+  margin: 5px;                  /* Espacio entre enlaces */
+  transition: 0.3s;             /* Suaviza cambios al pasar el mouse */
+  font-family: Arial, sans-serif;
+}
+
+/* 2. Pseudo-elemento ::before → le agrego un emoji a cada enlace */
+/* Esto es como si todos mis links tuvieran un "logo" automático */
+a::before {
+  content: "👉 ";               /* Emoji que aparece al inicio (puedo cambiarlo por 🚀, ⭐, ⚡, etc.) */
+  font-size: 1.1em;
+}
+
+/* 3. Cuando un enlace recibe foco (ejemplo: con TAB) */
+/* Esto ayuda a la accesibilidad, se ve claro cuál enlace está activo */
+a:focus {
+  outline: none;                /* Quito el borde azul del navegador */
+  background-color: #45a049;    /* Verde un poco más oscuro */
+  border: 2px solid black;      /* Le pongo un borde para resaltarlo */
+}
+
+/* 4. Primer enlace de la lista */
+/* Uso :first-child para identificarlo */
+li:first-child a {
+  background-color: #2196F3;    /* Azul */
+  font-weight: bold;            /* Letras en negrita */
+}
+
+/* 5. Último enlace de la lista */
+/* Uso :last-child para diferenciarlo */
+li:last-child a {
+  background-color: #f44336;    /* Rojo */
+  font-weight: bold;
+}
+
+/* 6. Cuando paso el mouse por encima */
+/* Se ve un efecto de hover sencillo pero llamativo */
+a:hover {
+  background-color: #333;       /* Fondo gris oscuro */
+  color: yellow;                /* Texto amarillo */
+}
+
+/* 7. Pseudo-elemento ::first-letter */
+/* Cambio solo la primera letra del enlace */
+a::first-letter {
+  font-size: 1.2em;             /* Más grande */
+  color: orange;                /* De color naranja */
+  font-weight: bold;            /* En negrita */
+}
+
+/* 8. Alterno colores entre pares e impares */
+/* Así no todos los enlaces tienen el mismo estilo */
+li:nth-child(odd) a {
+  background-color: #9c27b0;    /* Morado */
+}
+
+li:nth-child(even) a {
+  background-color: #ff9800;    /* Naranja */
+}
+
+/* 9. Estilos personalizados para mis enlaces con id y clases */
+/* Aquí practico usar #id y .clase */
+
+/* Enlace 2 con ID */
+#enlace-2 {
+  background-color: teal;       /* Verde azulado */
+  font-style: italic;           /* Texto en cursiva */
+}
+
+/* Enlace 3 con clase */
+.enlace-3 {
+  text-transform: uppercase;    /* Texto en MAYÚSCULAS */
+  background-color: #795548;    /* Marrón/café */
+}
+
+/* Enlace 4 con clase */
+.enlace-4 {
+  border: 2px dashed #000;      /* Borde punteado */
+  background-color: #ffc107;    /* Amarillo */
+  color: black;                 /* Texto negro */
+}
